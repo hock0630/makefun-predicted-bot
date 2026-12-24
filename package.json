@@ -1,0 +1,11 @@
+{
+  "name": "steady-signal",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=22.6"},
+  "scripts": {
+    "start": "node --experimental-strip-types main.ts",
+    "race": "node --experimental-strip-types runner.ts",
+    "test": "node --experimental-strip-types --test strategy.test.ts"
+  }
+}
