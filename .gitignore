@@ -1,0 +1,4 @@
+.env*
+output/
+.race/
+node_modules/
